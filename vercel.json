@@ -16,6 +16,18 @@
       "destination": "/gmvmax-tool/demo/index.html"
     },
     {
+      "source": "/ads-report/privacy",
+      "destination": "/ads-report/privacy/index.html"
+    },
+    {
+      "source": "/ads-report/data-deletion",
+      "destination": "/ads-report/data-deletion/index.html"
+    },
+    {
+      "source": "/ads-report/terms",
+      "destination": "/ads-report/terms/index.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
